@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.0
+
+- Based on Famlin 0.14.0, see the [release notes](https://github.com/TimVanOnckelen/famlin/releases/tag/v0.14.0).
+
 ## 0.11.0
 
 - Based on Famlin 0.11.0, see the [release notes](https://github.com/TimVanOnckelen/famlin/releases/tag/v0.11.0).
